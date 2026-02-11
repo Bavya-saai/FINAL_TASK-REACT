@@ -1,0 +1,237 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  /* height: 100vh; */
+  width: 100vw;
+  overflow-x: hidden;
+  /* background: linear-gradient(121deg, rgba(220, 255, 212, 1) 0%, rgb(162, 167, 166) 25%, rgb(162, 243, 242) 50%,rgb(228, 179, 247) 75%,rgb(240, 193, 240) 100%); */
+  background-repeat: no-repeat;
+}
+header {
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo h1 {
+  background: linear-gradient(
+    to right,
+    rgb(20, 20, 20),
+    rgb(141, 7, 29),
+    rgb(110, 5, 110),
+    rgb(15, 0, 15)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.logo img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60px;
+  width: 60px;
+  padding-bottom: 10px;
+}
+
+.navbar {
+  width: 100vw;
+  font-style: italic;
+  font-weight: 550;
+  font-size: 20px;
+  background-color: rgb(248, 248, 247);
+  background: linear-gradient(
+    121deg,
+    rgb(200, 201, 200) 0%,
+    rgb(68, 148, 141) 25%,
+    rgb(41, 145, 143) 50%,
+    rgb(111, 63, 129) 75%,
+    rgb(97, 3, 97) 100%
+  );
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 25px;
+  z-index: 1;
+}
+
+.navbar nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 10px 35px;
+}
+
+.navbar a {
+  color: black;
+  text-decoration: none;
+}
+.navbar a:hover {
+  color: rgb(252, 233, 252);
+  transform: scale(1.2);
+  transition: all 0.6s;
+}
+.nextNav {
+  height: 60px;
+  width: 100vw;
+  font-style: italic;
+  font-weight: 550;
+  font-size: 20px;
+  background: linear-gradient(
+    121deg,
+    rgba(220, 255, 212, 1) 0%,
+    rgb(150, 150, 150) 25%,
+    rgb(41, 145, 143) 50%,
+    rgb(208, 119, 243) 75%,
+    rgb(173, 7, 173) 100%
+  );
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  z-index: 1;
+  border: 1px solid rgb(253, 251, 251);
+}
+.nextNav a {
+  color: rgb(34, 34, 34);
+  text-decoration: none;
+}
+.nextNav a:hover {
+  color: rgb(248, 243, 235);
+  transform: scale(1.1);
+  transition: all 0.6s;
+}
+.nextNav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 12px;
+  background-color: #f5f5f5;
+}
+.nav-item a {
+  font-weight: 1000;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.nav-item .fb {
+  font-size: 18px;
+  color: #ebfa69;
+}
+.nav-item .bm {
+  font-size: 18px;
+  color: #ebfa69;
+}
+.nav-item .od {
+  font-size: 18px;
+  color: #ebfa69;
+}
+
+.logIn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.logIn .user:hover {
+  color: white;
+  transform: scale(1.5);
+  transition: all 0.6s;
+}
+.logIn .mobilebar:hover {
+  color: white;
+  transform: scale(1.5);
+  transition: all 0.6s;
+}
+
+/* Hide hamburger in desktop */
+.mobilebar {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Desktop visibility */
+.desktop-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.desktop-nextnav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 10px 0;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+    color: black;
+    width: 100%;
+  overflow: hidden;
+  /* position: fixed; */
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  padding: 50px 40px;
+  z-index: 2000;
+  background: linear-gradient(121deg, rgb(200, 201, 200) 0%, rgb(68, 148, 141) 25%, rgb(41, 145, 143) 50%, rgb(111, 63, 129) 75%, rgb(97, 3, 97) 100%);
+  gap: 50px;
+  top: 0;
+  height: 100vh;
+}
+
+.mobile-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.user {
+  cursor: pointer;
+}
+
+
+@media screen and (max-width: 1050px) {
+  .mobilebar {
+    display: block;
+  }
+  .nextNav{
+    display: none;
+  }
+  .navbar a{
+    display: none;
+  }
+}
+
+@media screen and (min-width: 1051px) {
+  .mobile-menu {
+    display: none;
+  }
+    
+}
+@media screen and(max-width:510px) {
+  .navbar h1{
+    font-size: 10px;
+
+  }
+  
+}
+/* .nav-item:hover {
+  color: #ebfa69;
+} */

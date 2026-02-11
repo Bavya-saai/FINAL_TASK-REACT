@@ -1,0 +1,17 @@
+
+.favourites{
+    background: linear-gradient(121deg, rgba(220, 255, 212, 1) 0%, rgb(162, 167, 166) 25%, rgb(162, 243, 242) 50%,rgb(228, 179, 247) 75%,rgb(240, 193, 240) 100%);
+}
+.favourites h1{
+    text-align: center;
+}
+
+.favourites p{
+    text-align: center;
+    color: brown;
+    font-size: 25px;
+    margin-top: 15px;
+}
+.book p{
+    color: aliceblue;
+}
