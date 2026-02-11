@@ -175,7 +175,7 @@ button:hover{
   }
   
 }
-@media screen and(max-width:510px) {
+@media screen and (max-width:510px) {
   .main_content h1{
     font-size: 20px;
 
